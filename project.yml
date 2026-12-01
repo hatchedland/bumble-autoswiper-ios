@@ -1,0 +1,41 @@
+name: SwipeAutomation
+options:
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "6.0"
+targets:
+  HostApp:
+    type: application
+    platform: iOS
+    sources: [HostApp]
+    settings:
+      base:
+        # Unique per signing team, so automatic signing works for anyone who builds this.
+        PRODUCT_BUNDLE_IDENTIFIER: com.swipeautomation.$(DEVELOPMENT_TEAM).HostApp
+    info:
+      path: HostApp/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+  SwipeUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SwipeUITests]
+    dependencies:
+      - target: HostApp
+    settings:
+      base:
+        TEST_TARGET_NAME: HostApp
+        PRODUCT_BUNDLE_IDENTIFIER: com.swipeautomation.$(DEVELOPMENT_TEAM).SwipeUITests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  SwipeUITests:
+    build:
+      targets:
+        HostApp: all
+        SwipeUITests: [test]
+    test:
+      targets: [SwipeUITests]

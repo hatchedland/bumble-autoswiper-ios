@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="iOS Swipe Automation logo">
+  <defs>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1.5" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1e1236"/>
+      <stop offset="1" stop-color="#08070d"/>
+    </radialGradient>
+    <g id="mark">
+      <!-- tilted card -->
+      <rect x="68" y="42" width="64" height="92" rx="10" transform="rotate(12 100 88)" fill="none" stroke-width="7"/>
+      <!-- swipe arrows -->
+      <path d="M44 162 L28 162 M36 154 L28 162 L36 170" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M128 162 L172 162 M164 154 L172 162 L164 170" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="86" cy="162" r="4"/>
+    </g>
+    <clipPath id="sliceA"><rect x="0" y="70" width="200" height="12"/></clipPath>
+    <clipPath id="sliceB"><rect x="0" y="118" width="200" height="8"/></clipPath>
+  </defs>
+  <style>
+    .cy { stroke: #00f0ff; fill: #00f0ff; mix-blend-mode: screen; animation: cy 2.4s steps(1) infinite; }
+    .mg { stroke: #ff2bd6; fill: #ff2bd6; mix-blend-mode: screen; animation: mg 2.4s steps(1) infinite; }
+    .main { stroke: #f4f2ff; fill: #f4f2ff; animation: shake 2.4s steps(1) infinite; }
+    .ga { stroke: #f4f2ff; fill: #f4f2ff; opacity: 0; animation: ga 2.4s steps(1) infinite; }
+    .gb { stroke: #00f0ff; fill: #00f0ff; opacity: 0; animation: gb 2.4s steps(1) infinite; }
+    @keyframes cy    { 0%{transform:translate(-2px,0)} 20%{transform:translate(-6px,1px)} 23%{transform:translate(-2px,0)} 60%{transform:translate(-9px,-2px)} 63%{transform:translate(-2px,0)} }
+    @keyframes mg    { 0%{transform:translate(2px,0)} 20%{transform:translate(6px,-1px)} 23%{transform:translate(2px,0)} 60%{transform:translate(9px,2px)} 63%{transform:translate(2px,0)} }
+    @keyframes shake { 0%{transform:translate(0,0)} 20%{transform:translate(1px,-1px)} 23%{transform:translate(0,0)} 60%{transform:translate(-2px,1px)} 63%{transform:translate(0,0)} }
+    @keyframes ga    { 0%{opacity:0} 20%{opacity:1;transform:translate(14px,0)} 24%{opacity:0} 60%{opacity:1;transform:translate(-18px,0)} 64%{opacity:0} }
+    @keyframes gb    { 0%{opacity:0} 61%{opacity:1;transform:translate(16px,0)} 64%{opacity:0} 85%{opacity:1;transform:translate(-8px,0)} 87%{opacity:0} }
+  </style>
+  <rect width="200" height="200" rx="28" fill="url(#bg)"/>
+  <use href="#mark" class="cy"/>
+  <use href="#mark" class="mg"/>
+  <use href="#mark" class="main"/>
+  <g clip-path="url(#sliceA)"><use href="#mark" class="ga"/></g>
+  <g clip-path="url(#sliceB)"><use href="#mark" class="gb"/></g>
+  <rect width="200" height="200" rx="28" fill="url(#scan)"/>
+</svg>

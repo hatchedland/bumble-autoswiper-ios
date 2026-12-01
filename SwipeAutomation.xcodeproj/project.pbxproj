@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		28BB08BDCBD10DA4AACEF95A /* PacedGestureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338429858A51A20A5044040A /* PacedGestureTests.swift */; };
+		45216F7424B1B4B54052CC80 /* HostApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C82FDF669832C53F0DD869FC /* HostApp.swift */; };
+		6D1DE6CBD1AE1B6F2ED2C681 /* HumanBehavior.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40099AFF66741337FAFD7707 /* HumanBehavior.swift */; };
+		B3F62F070AF1C8B7A1EF2902 /* SwipeGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A8F65D9A70A5D71F7B6283 /* SwipeGesture.swift */; };
+		D0BA17A4B1CB65F73528ED1D /* SwipeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E83B6AA5FC4ED0EA90931E /* SwipeConfig.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		488625C61A00F6CBF8A04412 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 284710A2C886B8A8F7EF78ED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 553A7990D640E18ACA2FCDCD;
+			remoteInfo = HostApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		32A8F65D9A70A5D71F7B6283 /* SwipeGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeGesture.swift; sourceTree = "<group>"; };
+		338429858A51A20A5044040A /* PacedGestureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacedGestureTests.swift; sourceTree = "<group>"; };
+		40099AFF66741337FAFD7707 /* HumanBehavior.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumanBehavior.swift; sourceTree = "<group>"; };
+		4331EC770C23C030F48041C9 /* SwipeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SwipeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		54ACBB3B8704A8804CB04DE6 /* HostApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HostApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5E83B6AA5FC4ED0EA90931E /* SwipeConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeConfig.swift; sourceTree = "<group>"; };
+		C5E86AE6C892CFA8CF262F5A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C82FDF669832C53F0DD869FC /* HostApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		17F91B595D6FCEE1A445DBEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				54ACBB3B8704A8804CB04DE6 /* HostApp.app */,
+				4331EC770C23C030F48041C9 /* SwipeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BEDB0ADB7418E330756D8B0 = {
+			isa = PBXGroup;
+			children = (
+				DB6AC3BF2677421CFB8C6D26 /* HostApp */,
+				D1BB922F8B17410519613E3D /* SwipeUITests */,
+				17F91B595D6FCEE1A445DBEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D1BB922F8B17410519613E3D /* SwipeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				40099AFF66741337FAFD7707 /* HumanBehavior.swift */,
+				338429858A51A20A5044040A /* PacedGestureTests.swift */,
+				A5E83B6AA5FC4ED0EA90931E /* SwipeConfig.swift */,
+				32A8F65D9A70A5D71F7B6283 /* SwipeGesture.swift */,
+			);
+			path = SwipeUITests;
+			sourceTree = "<group>";
+		};
+		DB6AC3BF2677421CFB8C6D26 /* HostApp */ = {
+			isa = PBXGroup;
+			children = (
+				C82FDF669832C53F0DD869FC /* HostApp.swift */,
+				C5E86AE6C892CFA8CF262F5A /* Info.plist */,
+			);
+			path = HostApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		553A7990D640E18ACA2FCDCD /* HostApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 87843A3767B56D8B1D37CF60 /* Build configuration list for PBXNativeTarget "HostApp" */;
+			buildPhases = (
+				A19604957B9777B5684B1331 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HostApp;
+			packageProductDependencies = (
+			);
+			productName = HostApp;
+			productReference = 54ACBB3B8704A8804CB04DE6 /* HostApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D786329D110A6EC62AF32341 /* SwipeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6923C38F034B805653F91C02 /* Build configuration list for PBXNativeTarget "SwipeUITests" */;
+			buildPhases = (
+				1653B512EC0CD6447D855EE0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99736F27887B7C7444F42BBA /* PBXTargetDependency */,
+			);
+			name = SwipeUITests;
+			packageProductDependencies = (
+			);
+			productName = SwipeUITests;
+			productReference = 4331EC770C23C030F48041C9 /* SwipeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		284710A2C886B8A8F7EF78ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					553A7990D640E18ACA2FCDCD = {
+						ProvisioningStyle = Automatic;
+					};
+					D786329D110A6EC62AF32341 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 553A7990D640E18ACA2FCDCD;
+					};
+				};
+			};
+			buildConfigurationList = FA63705BE2733C4EAAD21256 /* Build configuration list for PBXProject "SwipeAutomation" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5BEDB0ADB7418E330756D8B0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 17F91B595D6FCEE1A445DBEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				553A7990D640E18ACA2FCDCD /* HostApp */,
+				D786329D110A6EC62AF32341 /* SwipeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1653B512EC0CD6447D855EE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D1DE6CBD1AE1B6F2ED2C681 /* HumanBehavior.swift in Sources */,
+				28BB08BDCBD10DA4AACEF95A /* PacedGestureTests.swift in Sources */,
+				D0BA17A4B1CB65F73528ED1D /* SwipeConfig.swift in Sources */,
+				B3F62F070AF1C8B7A1EF2902 /* SwipeGesture.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A19604957B9777B5684B1331 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45216F7424B1B4B54052CC80 /* HostApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		99736F27887B7C7444F42BBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 553A7990D640E18ACA2FCDCD /* HostApp */;
+			targetProxy = 488625C61A00F6CBF8A04412 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		17A40DA85A69F219200A9E2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		49C855ACEE8A6761EC679E7A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.swipeautomation.$(DEVELOPMENT_TEAM).SwipeUITests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HostApp;
+			};
+			name = Release;
+		};
+		5E172D04BF1D2815D60BA0AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.swipeautomation.$(DEVELOPMENT_TEAM).SwipeUITests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HostApp;
+			};
+			name = Debug;
+		};
+		6EF902D926795A5F23C03715 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		83B1AA85F50AE4F3926EEE27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HostApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.swipeautomation.$(DEVELOPMENT_TEAM).HostApp";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DAD9BB44072D1051089E7006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HostApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.swipeautomation.$(DEVELOPMENT_TEAM).HostApp";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6923C38F034B805653F91C02 /* Build configuration list for PBXNativeTarget "SwipeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E172D04BF1D2815D60BA0AC /* Debug */,
+				49C855ACEE8A6761EC679E7A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		87843A3767B56D8B1D37CF60 /* Build configuration list for PBXNativeTarget "HostApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83B1AA85F50AE4F3926EEE27 /* Debug */,
+				DAD9BB44072D1051089E7006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA63705BE2733C4EAAD21256 /* Build configuration list for PBXProject "SwipeAutomation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EF902D926795A5F23C03715 /* Debug */,
+				17A40DA85A69F219200A9E2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 284710A2C886B8A8F7EF78ED /* Project object */;
+}
